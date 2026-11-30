@@ -79,4 +79,4 @@ Desenvolvido por **Nicolas Ribeiro, Gabriel Martins, Riquelme Reis, Ana Julia, M
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+EMPRESA CINEPÉDIA
