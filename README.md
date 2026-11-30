@@ -20,8 +20,7 @@ Sistema desenvolvido para o gerenciamento de uma biblioteca de filmes, permitind
 
 ## 💡 Sobre o Projeto
 
-O **Projeto Cinema** tem como objetivo simular e automatizar uma biblioteca de filmes. O sistema organiza o catálogo de filmes, atores e cadastro dos mesmos.
-
+O **Projeto Cinema** tem como objetivo simular e automatizar uma biblioteca de filmes. O sistema organiza o catálogo de filmes, atores e cadastro dos mesmos como pode ser vista na [documentação ABNT.](https://github.com/NicolasRibeiro06/Projeto_Cinema/blob/main/cinep%C3%A9dia/sistema_filmesABNT.doc) 
 
 ---
 
