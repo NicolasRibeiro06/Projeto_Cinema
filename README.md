@@ -14,7 +14,7 @@ Sistema desenvolvido para o gerenciamento de uma biblioteca de filmes, permitind
 - [🛠 Tecnologias Utilizadas](#-tecnologias-utilizadas)
 - [🎨 Protótipo (Figma)](#-protótipo-figma)
 - [📸 Demonstração do Sistema](#-demonstração-do-sistema)
-- [👨‍💻 Autores](#-autores)
+- [👨‍💻 Autores](#-Autores)
 - [📄 Licença](#-licença)
 
 ---
