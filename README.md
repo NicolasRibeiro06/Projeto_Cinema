@@ -56,7 +56,7 @@ https://github.com/user-attachments/assets/9c0a10f0-e207-414e-b6c7-b7e99aad3d30
 
 ---
 
-## 📸 Gravação da tela 
+## 📸 Demonstração do Sistema
 >*atenção não está finalizado*
 ### 🔹 Versão 01
 
