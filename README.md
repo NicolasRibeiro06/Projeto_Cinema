@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/9c0a10f0-e207-414e-b6c7-b7e99aad3d30
 ---
 
 ## 📸 Demonstração do Sistema
->*atenção não está finalizado*
+> **Nota:** O projeto encontra-se em evolução contínua
 ### 🔹 Versão 01
 
 https://github.com/user-attachments/assets/4ff26593-8d94-48a7-a895-d142e5d2dd8e
