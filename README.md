@@ -9,12 +9,13 @@ Sistema desenvolvido para o gerenciamento de uma biblioteca de filmes, permitind
 
 ## 📋 Índice
 
-- [Sobre o Projeto]
-- [Funcionalidades]
-- [Tecnologias Utilizadas]
-- [Capturas de Tela]
-- [Autor]
-- [Licença]
+- [💡 Sobre o Projeto](#-sobre-o-projeto)
+- [✨ Funcionalidades](#-funcionalidades)
+- [🛠 Tecnologias Utilizadas](#-tecnologias-utilizadas)
+- [🎨 Protótipo (Figma)](#-protótipo-figma)
+- [📸 Demonstração do Sistema](#-demonstração-do-sistema)
+- [👨‍💻 Autores](#-autores)
+- [📄 Licença](#-licença)
 
 ---
 
@@ -35,17 +36,20 @@ O **Projeto Cinema** tem como objetivo simular e automatizar uma biblioteca de f
 
 ## 🛠 Tecnologias Utilizadas
 
-As seguintes ferramentas e tecnologias foram utilizadas na construção do projeto:
-
-- **Front-end:** `[ HTML5 e CSS3]`
-- **Back-end:** `[ PHP ]`
-- **Banco de Dados:** `[ MySQL ]`
-- **Outras Ferramentas:** `[ GitHub e Figma]`
+| Camada / Área | Tecnologias |
+| :--- | :--- |
+| **Front-end** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Back-end** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) |
+| **Banco de Dados** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Design & Versionamento** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 ---
-## Figma-Protótipo
+## 🎨 Protótipo (Figma)
 
+Visualização da interface planejada para o sistema:
 
 https://github.com/user-attachments/assets/9c0a10f0-e207-414e-b6c7-b7e99aad3d30
+
+
 
 
 
@@ -54,12 +58,11 @@ https://github.com/user-attachments/assets/9c0a10f0-e207-414e-b6c7-b7e99aad3d30
 
 ## 📸 Gravação da tela 
 >*atenção não está finalizado*
-
+### 🔹 Versão 01
 
 https://github.com/user-attachments/assets/4ff26593-8d94-48a7-a895-d142e5d2dd8e
 
-
-# Versão 02 do projeto
+### 🔹 Versão 02
 
 
 
@@ -85,7 +88,13 @@ https://github.com/user-attachments/assets/d6a93fd5-b51b-42b1-9a38-ff7069ed6d01
 
 ## 👨‍💻 Autores
 
-Desenvolvido por **Nicolas Ribeiro, Gabriel Martins, Riquelme Reis, Ana Julia, Maria Vilela**.
+Desenvolvido por:
+* **Nicolas Ribeiro**
+* **Gabriel Martins**
+* **Riquelme Reis**
+* **Ana Julia**
+* **Maria Vilela**
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/NicolasRibeiro06](https://github.com/NicolasRibeiro06))
 
@@ -93,4 +102,4 @@ Desenvolvido por **Nicolas Ribeiro, Gabriel Martins, Riquelme Reis, Ana Julia, M
 
 ## 📄 Licença
 
-EMPRESA CINEPÉDIA
+Este projeto foi desenvolvido sob a licença **MIT** — **EMPRESA CINEPÉDIA**.
