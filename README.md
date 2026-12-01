@@ -99,7 +99,5 @@ Desenvolvido por:
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)]([https://github.com/NicolasRibeiro06](https://github.com/NicolasRibeiro06))
 
 ---
-
-## 📄 Licença
-
-Este projeto foi desenvolvido sob a licença **MIT** — **EMPRESA CINEPÉDIA**.
+**EMPRESA CINEPÉDIA**.
+## <img width="100" height="100" alt="Logotipo produtora audiovisual cinema vídeo moderno preto vermelho" src="https://github.com/user-attachments/assets/9bab307a-7f7d-4abb-a69f-1d7ec18ec19f" />
