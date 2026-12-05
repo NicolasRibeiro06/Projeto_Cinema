@@ -69,6 +69,10 @@ https://github.com/user-attachments/assets/4ff26593-8d94-48a7-a895-d142e5d2dd8e
 
 
 https://github.com/user-attachments/assets/d6a93fd5-b51b-42b1-9a38-ff7069ed6d01
+
+
+
+
 ---
 
 ## 📊Apresentação
