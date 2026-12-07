@@ -1,6 +1,6 @@
 # 🎬 Projeto Cinema
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Status](https://img.shields.io/badge/status-em%20concluído-green)
 ![Licença](https://img.shields.io/badge/license-MIT-blue)
 
 Sistema desenvolvido para o gerenciamento de uma biblioteca de filmes, permitindo a visualização de filmes cadastrados.
