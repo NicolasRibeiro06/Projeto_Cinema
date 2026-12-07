@@ -15,7 +15,7 @@ Sistema desenvolvido para o gerenciamento de uma biblioteca de filmes, permitind
 - [🎨 Protótipo (Figma)](#-protótipo-figma)
 - [📸 Demonstração do Sistema](#-demonstração-do-sistema)
 - [👨‍💻 Autores](#-Autores)
-- [📄 Licença](#-licença)
+
 
 ---
 
